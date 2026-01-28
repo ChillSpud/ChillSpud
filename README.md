@@ -1,4 +1,4 @@
-## Exploring ML and AI
+## Busy Exploring ML and AI 🔭
 
 <!--
 **ChillSpud/ChillSpud** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
